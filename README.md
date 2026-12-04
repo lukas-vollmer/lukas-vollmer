@@ -1,3 +1,3 @@
 # Hi, I'm Lukas Vollmer 👋
 
-**CTO & Co-Founder @ Uplane** · Big Nuxt supporter 💚
+**CTO & Co-Founder @ Uplane** - based in SF
